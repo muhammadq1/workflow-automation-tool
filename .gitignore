@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# Generated reports
+output/*
+!output/.gitkeep
+
+# Secrets / local API config
+.env
+
+# Excel lock files
+~$*.xlsx
+
+# OS
+.DS_Store
